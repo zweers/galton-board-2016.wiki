@@ -1,0 +1,1 @@
+more info and dimensions: https://www.servocity.com/hs-311-servo
