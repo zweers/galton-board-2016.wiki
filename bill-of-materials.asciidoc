@@ -1,0 +1,9 @@
+servo: [hitec hs 311](https://github.com/zweers/galton-board-2016/wiki/servo-hitec-hs-311)
+
+suppliers: 
+
+balls: steel bearing balls [balls 3/8](http://www.aandrijfshop.nl/bearings-c68/balls-c134/kogel-3-8-9-525-mm.html)
+
+arduino mega or clone
+
+relay 4 channel card, such as 4 relay module x
