@@ -1,6 +1,6 @@
 Welcome to the galton-board-2016 wiki!
 
-the galton board which drives pumps for rain simulation. a falling sphere determines which pump is used. The board is connected to relais that swich on and off waterpumps. a servo nmechanism supplies the balls. the balls are detected bij an ir breakbeam construction
+The galton board drives pumps for rain simulation. A ball which is dropped in a randomly chosen slot determines the intensity of rain
 ----
 software: arduino sketches
 -----
